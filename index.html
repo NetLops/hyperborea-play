@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071424">
+<meta name="description" content="掠过黄金城，或替南岸的补帆人送一封迟了三十年的家书。浏览器 3D 互动体验。">
+<title>亥珀波瑞亚 · 雪翼 | Hyperborea</title>
+<link rel="icon" href="data:,">
+<style>
+  html{background:#071424;color:#f7edda;font:16px/1.7 system-ui;text-align:center}
+  body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 120%,#335872,transparent 70%)}
+  main{padding:2em}small{letter-spacing:.45em;color:#ecc993}h1{font:500 clamp(24px,5vw,48px) "Songti SC",serif}
+  a{display:inline-block;color:inherit;padding:.6em 1.6em;border:1px solid #d6b67980;border-radius:.4em;text-decoration:none;margin:.4em}
+  a:hover,a:focus-visible{background:#ecc993;color:#071424}
+</style>
+</head>
+<body>
+<main>
+  <small>HYPERBOREA</small>
+  <h1>亥珀波瑞亚 · 雪翼</h1>
+  <a href="./desktop/">电脑版</a><a href="./mobile/">手机版</a>
+  <noscript><p>启用 JavaScript 后即可游玩。</p></noscript>
+</main>
+<script>
+  const mobile=navigator.maxTouchPoints>0||matchMedia('(pointer: coarse)').matches
+  location.replace((mobile?'./mobile/':'./desktop/')+location.search+location.hash)
+</script>
+</body>
+</html>
