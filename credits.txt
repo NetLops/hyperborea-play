@@ -1,4 +1,4 @@
-亥珀波瑞亚 · 雪翼  /  Hyperborea
+亥珀波瑞亚  /  Hyperborea
 非官方、非商业同人体验。部分模型使用 Tripo 制作，材质来源包括 Poly Haven（CC0）。
 对白使用 Breeze TTS 2 等本地工具合成。Built with Meta Llama 3.
 
@@ -48,7 +48,7 @@ https://discord.gg/vJqnRUYRfT
 
 —— MOTION.txt ——
 
-亥珀波瑞亚 · 雪翼　动作素材说明
+亥珀波瑞亚　动作素材说明
 
 Open Motion Project by ACCAD / The Ohio State University
 https://accad.osu.edu/research/motion-lab/mocap-system-and-data
@@ -195,7 +195,7 @@ For more information, please see
 
 —— SOUND-CREDITS.txt ——
 
-雪翼 · 冰湖回响
+冰湖回响
 Sound sources and acknowledgements
 
 The new music is original. The live sound design combines edited,
